@@ -1,0 +1,101 @@
+
+/* ESTILO GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* tipografia y colores */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #848d7c;
+    color: #ffffff;
+}
+header {
+    background-color: #4e4e4e ;
+    color: #2e7d32;
+    padding: 20px;
+}
+/* titulo h1 */
+header h1 {
+    margin-bottom: 10px;
+}
+/* Menu de navegacion con flexbox */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+/* contenido principal */
+main {
+    padding: 20px;
+}
+/* seccion de .hero */
+.hero {
+    background-color: #2e7d32;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    text-align: center;
+}
+/* Imágenes generales */
+img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 10px;
+    border-radius: 6px;
+}
+/* pagina html de productos */
+section {
+    background-color: #2e7d32;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+}
+/* pagina html de contacto */
+.contacto-seccion {
+    background-color: #2e7d32;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+/* medios de contacto con flexbox */
+.medios-contacto {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+footer {
+    background-color: #1b5e20;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+/* vista para mobile */
+@media (max-width: 768px) {
+
+/* navegacion en columna */
+    nav ul {
+        flex-direction: column;
+    }
+
+    header {
+        text-align: center;
+    }
+
+    section {
+        padding: 12px;
+    }
+}
